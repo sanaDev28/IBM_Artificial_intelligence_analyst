@@ -58,4 +58,4 @@ Currently under development.
 
 Author
 
-Vaishnavi Choudhar
+Vaishnavi Choudhary
